@@ -220,8 +220,8 @@
   "sector": "Nature",
   "checked": "https://hrms.iucn.org/iresy/index.cfm?event=vac.showOpenList",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -507,10 +507,10 @@
   "name": "Fauna & Flora",
   "sector": "Nature",
   "checked": "https://www.fauna-flora.org/career/",
-  "method": "page scan",
-  "found": 2,
+  "method": "",
+  "found": 0,
   "open": 2,
-  "error": ""
+  "error": "Website returned an error (525)"
  },
  {
   "name": "Greenpeace UK",
@@ -598,8 +598,8 @@
   "sector": "Cities",
   "checked": "https://ukgbc.org/opportunities/#Opportunities",
   "method": "page scan",
-  "found": 2,
-  "open": 2,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -607,8 +607,8 @@
   "sector": "Humanitarian aid",
   "checked": "https://www.unicef.org.uk/careers/jobs-available/",
   "method": "page scan",
-  "found": 4,
-  "open": 4,
+  "found": 3,
+  "open": 3,
   "error": ""
  },
  {
@@ -661,8 +661,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 16,
-  "open": 16,
+  "found": 15,
+  "open": 15,
   "error": ""
  },
  {
