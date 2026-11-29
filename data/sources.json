@@ -193,8 +193,8 @@
   "sector": "Food & agriculture",
   "checked": "https://oneacrefund.org/careers/job-openings?field_country_target_id%5B138%5D=138&viewsreference%5Bcompressed%5D=eJxtkM0OgkAMhN9lzxyMGg2-zKawZW1SClmKiSG8u1vwL8phDzPf7KTt5AIouMvkIMWxRVF3kZG5cEwtvUUPEdNLKCnjS3RNM-AzNxcOBSrG4LOnJHGw5n6smGpQ6sQ3xIop25tu4epONA_h9d7jV3jTnm2uZHZ-pPeFWjMkiAn6q_sNUMj4XB7_AIPEugv2G-VDG0IOXqA1sAqmwRb7ZBLeaLAllvLDvtyfMlzDpNj6gGwX3s0PEMuEQA",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -507,10 +507,10 @@
   "name": "Fauna & Flora",
   "sector": "Nature",
   "checked": "https://www.fauna-flora.org/career/",
-  "method": "",
-  "found": 0,
-  "open": 2,
-  "error": "Website returned an error (525)"
+  "method": "page scan",
+  "found": 3,
+  "open": 3,
+  "error": ""
  },
  {
   "name": "Greenpeace UK",
@@ -760,8 +760,8 @@
   "sector": "Nature",
   "checked": "https://earthwatch.org.uk/jobs/",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -922,8 +922,8 @@
   "sector": "Climate",
   "checked": "https://ashden.org/jobs/",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
