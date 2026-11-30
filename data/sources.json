@@ -76,8 +76,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.upliftuk.org/jobs",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -156,18 +156,18 @@
   "name": "Hubbub",
   "sector": "Fashion & circularity",
   "checked": "https://hubbub.org.uk/join-the-team",
-  "method": "",
+  "method": "page scan",
   "found": 0,
   "open": 0,
-  "error": "Website returned an error (403)"
+  "error": ""
  },
  {
   "name": "InfluenceMap",
   "sector": "Finance",
   "checked": "https://apply.workable.com/influencemap/",
   "method": "recruitment software (workable)",
-  "found": 0,
-  "open": 0,
+  "found": 4,
+  "open": 2,
   "error": ""
  },
  {
@@ -193,8 +193,8 @@
   "sector": "Food & agriculture",
   "checked": "https://oneacrefund.org/careers/job-openings?field_country_target_id%5B138%5D=138&viewsreference%5Bcompressed%5D=eJxtkM0OgkAMhN9lzxyMGg2-zKawZW1SClmKiSG8u1vwL8phDzPf7KTt5AIouMvkIMWxRVF3kZG5cEwtvUUPEdNLKCnjS3RNM-AzNxcOBSrG4LOnJHGw5n6smGpQ6sQ3xIop25tu4epONA_h9d7jV3jTnm2uZHZ-pPeFWjMkiAn6q_sNUMj4XB7_AIPEugv2G-VDG0IOXqA1sAqmwRb7ZBLeaLAllvLDvtyfMlzDpNj6gGwX3s0PEMuEQA",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 1,
+  "open": 1,
   "error": ""
  },
  {
@@ -220,8 +220,8 @@
   "sector": "Nature",
   "checked": "https://hrms.iucn.org/iresy/index.cfm?event=vac.showOpenList",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 1,
+  "open": 1,
   "error": ""
  },
  {
@@ -444,10 +444,10 @@
   "name": "Sustainable Food Trust",
   "sector": "Food & agriculture",
   "checked": "https://sustainablefoodtrust.org/get-involved/",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website didn't respond"
  },
  {
   "name": "British Standards Institution (BSI)",
@@ -508,8 +508,8 @@
   "sector": "Nature",
   "checked": "https://www.fauna-flora.org/career/",
   "method": "page scan",
-  "found": 3,
-  "open": 3,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -760,8 +760,8 @@
   "sector": "Nature",
   "checked": "https://earthwatch.org.uk/jobs/",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 1,
+  "open": 1,
   "error": ""
  },
  {
@@ -922,8 +922,8 @@
   "sector": "Climate",
   "checked": "https://ashden.org/jobs/",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 1,
+  "open": 1,
   "error": ""
  },
  {
