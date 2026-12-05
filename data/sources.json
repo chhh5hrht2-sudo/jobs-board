@@ -139,8 +139,8 @@
   "sector": "Energy",
   "checked": "https://www.seforall.org/get-involved/jobs-procurements",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
@@ -156,18 +156,18 @@
   "name": "Hubbub",
   "sector": "Fashion & circularity",
   "checked": "https://hubbub.org.uk/join-the-team",
-  "method": "",
+  "method": "page scan",
   "found": 0,
   "open": 0,
-  "error": "Website returned an error (403)"
+  "error": ""
  },
  {
   "name": "InfluenceMap",
   "sector": "Finance",
   "checked": "https://apply.workable.com/influencemap/",
   "method": "recruitment software (workable)",
-  "found": 0,
-  "open": 0,
+  "found": 2,
+  "open": 2,
   "error": ""
  },
  {
@@ -238,8 +238,8 @@
   "sector": "Nature",
   "checked": "https://naturemetrics.jobs.personio.de/",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 3,
+  "open": 3,
   "error": ""
  },
  {
@@ -274,8 +274,8 @@
   "sector": "Nature",
   "checked": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC106GF.display_srch_all?WVID=5223411NZL",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 4,
+  "open": 4,
   "error": ""
  },
  {
@@ -607,8 +607,8 @@
   "sector": "Humanitarian aid",
   "checked": "https://www.unicef.org.uk/careers/jobs-available/",
   "method": "page scan",
-  "found": 2,
-  "open": 2,
+  "found": 3,
+  "open": 3,
   "error": ""
  },
  {
@@ -661,8 +661,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 20,
-  "open": 20,
+  "found": 25,
+  "open": 25,
   "error": ""
  },
  {
@@ -814,8 +814,8 @@
   "sector": "Think tank",
   "checked": "https://eciu.net/about/vacancies",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 2,
+  "open": 2,
   "error": ""
  },
  {
