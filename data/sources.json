@@ -661,8 +661,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 25,
-  "open": 25,
+  "found": 23,
+  "open": 23,
   "error": ""
  },
  {
@@ -733,8 +733,8 @@
   "sector": "Nature",
   "checked": "https://www.cpre.org.uk/about-us/jobs/",
   "method": "page scan",
-  "found": 1,
-  "open": 1,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
