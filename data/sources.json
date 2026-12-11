@@ -156,10 +156,10 @@
   "name": "Hubbub",
   "sector": "Fashion & circularity",
   "checked": "https://hubbub.org.uk/join-the-team",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website returned an error (403)"
  },
  {
   "name": "InfluenceMap",
@@ -661,26 +661,26 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 24,
-  "open": 24,
+  "found": 25,
+  "open": 25,
   "error": ""
  },
  {
   "name": "Opportunity Green",
   "sector": "Campaigns & policy",
   "checked": "https://opportunitygreen.org/work-with-us/",
-  "method": "page scan",
-  "found": 2,
+  "method": "",
+  "found": 0,
   "open": 2,
-  "error": ""
+  "error": "Website didn't respond"
  },
  {
   "name": "Sylvera",
   "sector": "Carbon",
   "checked": "https://jobs.ashbyhq.com/sylvera?locationId=a5fc2262-ca10-421e-b420-4246a385fa1e",
   "method": "recruitment software (ashby)",
-  "found": 9,
-  "open": 9,
+  "found": 10,
+  "open": 10,
   "error": ""
  },
  {
