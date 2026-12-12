@@ -120,10 +120,10 @@
   "name": "National Energy System Operator (NESO)",
   "sector": "Energy",
   "checked": "https://neso.wd103.myworkdayjobs.com/Careers",
-  "method": "",
+  "method": "page scan",
   "found": 0,
   "open": 0,
-  "error": "Website returned an error (429)"
+  "error": ""
  },
  {
   "name": "SmartestEnergy",
@@ -661,18 +661,18 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 25,
-  "open": 25,
+  "found": 22,
+  "open": 22,
   "error": ""
  },
  {
   "name": "Opportunity Green",
   "sector": "Campaigns & policy",
   "checked": "https://opportunitygreen.org/work-with-us/",
-  "method": "",
-  "found": 0,
+  "method": "page scan",
+  "found": 2,
   "open": 2,
-  "error": "Website didn't respond"
+  "error": ""
  },
  {
   "name": "Sylvera",
