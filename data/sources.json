@@ -120,10 +120,10 @@
   "name": "National Energy System Operator (NESO)",
   "sector": "Energy",
   "checked": "https://neso.wd103.myworkdayjobs.com/Careers",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website returned an error (429)"
  },
  {
   "name": "SmartestEnergy",
@@ -661,8 +661,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 22,
-  "open": 22,
+  "found": 21,
+  "open": 21,
   "error": ""
  },
  {
