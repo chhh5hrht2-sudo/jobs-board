@@ -139,8 +139,8 @@
   "sector": "Energy",
   "checked": "https://www.seforall.org/get-involved/jobs-procurements",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 1,
+  "open": 1,
   "error": ""
  },
  {
@@ -211,8 +211,8 @@
   "sector": "Nature",
   "checked": "https://globalcanopy.org/jobs/",
   "method": "page scan",
-  "found": 18,
-  "open": 18,
+  "found": 19,
+  "open": 19,
   "error": ""
  },
  {
@@ -274,8 +274,8 @@
   "sector": "Nature",
   "checked": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC106GF.display_srch_all?WVID=5223411NZL",
   "method": "page scan",
-  "found": 8,
-  "open": 8,
+  "found": 12,
+  "open": 12,
   "error": ""
  },
  {
@@ -382,8 +382,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://globalwitness.org/en/careers/current-vacancies/",
   "method": "page scan",
-  "found": 0,
-  "open": 0,
+  "found": 1,
+  "open": 1,
   "error": ""
  },
  {
@@ -508,8 +508,8 @@
   "sector": "Nature",
   "checked": "https://www.fauna-flora.org/career/",
   "method": "page scan",
-  "found": 3,
-  "open": 3,
+  "found": 2,
+  "open": 2,
   "error": ""
  },
  {
@@ -661,8 +661,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 21,
-  "open": 21,
+  "found": 22,
+  "open": 22,
   "error": ""
  },
  {
@@ -670,8 +670,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://opportunitygreen.org/work-with-us/",
   "method": "page scan",
-  "found": 2,
-  "open": 2,
+  "found": 0,
+  "open": 0,
   "error": ""
  },
  {
