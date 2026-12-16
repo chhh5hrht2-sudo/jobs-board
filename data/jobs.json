@@ -9,7 +9,7 @@
    "location": "",
    "sector": "Humanitarian aid",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "ac3aabb7767f": {
@@ -20,7 +20,7 @@
    "location": "",
    "sector": "Sustainable business",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "a8ce8c50b2ff": {
@@ -286,7 +286,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "9ba46c2ed0f6": {
@@ -297,7 +297,7 @@
    "location": "",
    "sector": "Transport",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "b3ad6b402c71": {
@@ -332,7 +332,8 @@
    "sector": "Food & agriculture",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "d02f2d39228e": {
    "org": "One Acre Fund",
@@ -1388,7 +1389,7 @@
    "location": "",
    "sector": "Energy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e2dd257cc1c5": {
@@ -1822,7 +1823,7 @@
    "location": "",
    "sector": "Fashion & circularity",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "a65b728caf4e": {
@@ -2001,7 +2002,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "25bfdaebe1c7": {
@@ -2012,7 +2013,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "efe9a1cacefe": {
@@ -2047,9 +2048,8 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-11-25",
-   "status": "closed",
-   "closed_on": "2026-11-26"
+   "last_seen": "2026-12-16",
+   "status": "open"
   },
   "f3cdf4bc1228": {
    "org": "World Resources Institute",
@@ -2131,7 +2131,7 @@
    "location": "London",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e0ce64ecfa09": {
@@ -2178,7 +2178,7 @@
    "location": "London",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "94cc0a078bb4": {
@@ -2189,7 +2189,7 @@
    "location": "Singapore",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "9bbd30114587": {
@@ -2200,7 +2200,7 @@
    "location": "Sao Paulo",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "ef236ed73534": {
@@ -2211,7 +2211,7 @@
    "location": "London",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "7bcb6e5f1217": {
@@ -2235,7 +2235,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "cd556c2560e6": {
    "org": "IIED",
@@ -2245,7 +2246,7 @@
    "location": "",
    "sector": "Think tank",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "4635ad205a89": {
@@ -2256,7 +2257,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "dba2fbfe22ac": {
@@ -2267,7 +2268,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "606ab7409224": {
@@ -2278,7 +2279,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "5190e21d1bba": {
@@ -2290,7 +2291,8 @@
    "sector": "Climate",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "1bcdc10dd64c": {
    "org": "WWF-UK",
@@ -2455,7 +2457,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "995591dc36cc": {
@@ -2466,7 +2468,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "61a34981f1de": {
@@ -2477,7 +2479,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "2f1c85affcbd": {
@@ -2488,7 +2490,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "1415dd786938": {
@@ -2499,7 +2501,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "b21a6e4c42dd": {
@@ -2510,7 +2512,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "a91c69f7dd32": {
@@ -2521,7 +2523,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "1c9ac65932da": {
@@ -2532,7 +2534,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "60fe2e12e451": {
@@ -2543,7 +2545,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "6c752da50ecf": {
@@ -2554,7 +2556,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "8b05384e0afc": {
@@ -2565,7 +2567,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "a7b9071ef716": {
@@ -2576,7 +2578,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "de04c3460974": {
@@ -2587,7 +2589,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "f8bf28bf9b93": {
@@ -2598,7 +2600,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "733a8af355c6": {
@@ -2609,7 +2611,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "cf9959c49808": {
@@ -2620,7 +2622,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "11ec260431f8": {
@@ -2631,7 +2633,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "0636f7d19ce3": {
@@ -2642,7 +2644,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e40778654ea2": {
@@ -3289,7 +3291,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "f03849eaa3fc": {
@@ -3300,7 +3302,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "adf09fb10082": {
@@ -3311,7 +3313,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "ab0073dc34da": {
@@ -3334,7 +3336,7 @@
    "location": "",
    "sector": "Energy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "c9a45ac2b193": {
@@ -3345,7 +3347,7 @@
    "location": "",
    "sector": "Energy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "d2b6a95542ed": {
@@ -3428,7 +3430,7 @@
    "location": "London",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "8be4c6844dcf": {
@@ -3775,7 +3777,7 @@
    "location": "",
    "sector": "Energy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "7c5ddeb75d43": {
@@ -4074,7 +4076,7 @@
    "location": "Singapore",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "bfb5993810f9": {
@@ -4277,7 +4279,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "afa4e8525f4c": {
@@ -4288,7 +4290,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e2853ab62311": {
@@ -4311,7 +4313,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "2dce25894357": {
@@ -4418,7 +4420,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e3e9fd52b806": {
@@ -4513,7 +4515,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "7053d1413261": {
@@ -4572,7 +4574,7 @@
    "location": "Circle Economy Foundation",
    "sector": "Sustainable business",
    "source": "recruitment software (personio)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "add5ff33792d": {
@@ -4594,7 +4596,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "c2f849260d1d": {
@@ -4605,7 +4607,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "fd3fcc02c8a3": {
@@ -4940,7 +4942,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "482d67309104": {
@@ -4975,7 +4977,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "69fa2075b247": {
@@ -4986,7 +4988,7 @@
    "location": "London",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "c17df503375d": {
@@ -4997,7 +4999,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "b622a192a76f": {
@@ -5008,7 +5010,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "4abb29b62a53": {
@@ -5031,7 +5033,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "91697d992176": {
@@ -5054,7 +5056,7 @@
    "location": "",
    "sector": "Humanitarian aid",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "009963b4f8fb": {
@@ -5066,7 +5068,8 @@
    "sector": "Campaigns & policy",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "4d93b08a216b": {
    "org": "World Resources Institute",
@@ -5077,7 +5080,8 @@
    "sector": "Campaigns & policy",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "85826da1d634": {
    "org": "World Resources Institute",
@@ -5088,7 +5092,8 @@
    "sector": "Campaigns & policy",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "0d821cf7b4f2": {
    "org": "Sylvera",
@@ -5098,7 +5103,7 @@
    "location": "United States",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "89ab74704190": {
@@ -5109,7 +5114,7 @@
    "location": "São Paulo, Brazil",
    "sector": "Finance",
    "source": "recruitment software (workable)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "74b0341c61e4": {
@@ -5120,7 +5125,7 @@
    "location": "Tokyo, Japan",
    "sector": "Finance",
    "source": "recruitment software (workable)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "690e2e1ef8e6": {
@@ -5131,7 +5136,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "c1fe3c0127d3": {
@@ -5142,7 +5147,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "227ceb760fb2": {
@@ -5153,7 +5158,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "63eb316f0227": {
@@ -5224,7 +5229,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "a7d1807e0af9": {
@@ -5235,7 +5240,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "902e05841daa": {
@@ -5246,7 +5251,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "f55d75cdaea4": {
@@ -5257,7 +5262,7 @@
    "location": "",
    "sector": "Think tank",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "4203928b5ff4": {
@@ -5268,7 +5273,7 @@
    "location": "",
    "sector": "Think tank",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "2306154a8164": {
@@ -5531,7 +5536,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "32a8dfd8de28": {
@@ -5542,7 +5547,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "98f5796695d4": {
@@ -5553,7 +5558,7 @@
    "location": "",
    "sector": "Humanitarian aid",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e326f0346513": {
@@ -5804,7 +5809,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "67106b9feafd": {
@@ -5815,7 +5820,7 @@
    "location": "Singapore",
    "sector": "Carbon",
    "source": "recruitment software (ashby)",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "6680839c2db9": {
@@ -5934,7 +5939,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "c926f9dc879c": {
@@ -6137,7 +6142,7 @@
    "location": "",
    "sector": "Energy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "35c0b3b2ad73": {
@@ -6148,7 +6153,7 @@
    "location": "",
    "sector": "Nature",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "e93202ff3f46": {
@@ -6160,7 +6165,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "2be1effba928": {
    "org": "WWF-UK",
@@ -6171,7 +6177,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "3794975c52b0": {
    "org": "WWF-UK",
@@ -6182,7 +6189,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "d2d9cd862b8b": {
    "org": "WWF-UK",
@@ -6193,7 +6201,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "28352e2aa68b": {
    "org": "WWF-UK",
@@ -6204,7 +6213,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "527fb64f402f": {
    "org": "WWF-UK",
@@ -6215,7 +6225,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "70f57e5dcdfd": {
    "org": "WWF-UK",
@@ -6226,7 +6237,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "b27a30c7bdc4": {
    "org": "WWF-UK",
@@ -6237,7 +6249,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "963c97759ea1": {
    "org": "WWF-UK",
@@ -6248,7 +6261,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "cb597ae0519b": {
    "org": "WWF-UK",
@@ -6259,7 +6273,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "e9278934ac4f": {
    "org": "WWF-UK",
@@ -6270,7 +6285,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "bfbd540c8589": {
    "org": "WWF-UK",
@@ -6281,7 +6297,8 @@
    "sector": "Nature",
    "source": "page scan",
    "last_seen": "2026-12-14",
-   "status": "open"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "1125692eab7b": {
    "org": "Global Witness",
@@ -6291,7 +6308,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "98fea302e55f": {
@@ -6302,7 +6319,7 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "status": "open"
   },
   "7fc63920b6b0": {
@@ -6313,7 +6330,150 @@
    "location": "",
    "sector": "Campaigns & policy",
    "source": "page scan",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "5cfda723f2c6": {
+   "org": "IUCN",
+   "first_seen": "2026-12-16",
+   "title": "National Technical Advisor-Enhancing Sustainability of the Transboundary Cambodia–Mekong River Delta Aquifer (CMDA) project",
+   "url": "https://hrms.iucn.org/iresy/index.cfm?event=vac.offline.download&offline_vacancy_id=6910",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "7c9077d19c1d": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Seafood Sustainability Officer",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID%3d4131816Qdr%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "0f3cb72704db": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Seafood Sustainability Officer REQ001053: Send to a friend",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC108GF.open?VACANCY_ID%3d4131816Qdr%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "7b9206d5a5a1": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Seafood Sustainability Officer REQ001053: Apply online",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC109DF.open?REQUEST=RET&PROFILE=VACANCY_ID.TVACANCY=4131816Qdr&VACANCY_ID=4131816Qdr&ACTION_ID=WEB_REC&USESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA&CONT=GUEST",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "07dbac4d5baa": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Seafood Sustainability Officer REQ001053 Job profile",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID%3d4131816Qdr%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "76d1f4164065": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Internal Communications Manager",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID%3d4665486RJb%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "dbbe98014728": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Internal Communications Manager REQ001055: Send to a friend",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC108GF.open?VACANCY_ID%3d4665486RJb%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "65c2fa559243": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Internal Communications Manager REQ001055: Apply online",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC109DF.open?REQUEST=RET&PROFILE=VACANCY_ID.TVACANCY=4665486RJb&VACANCY_ID=4665486RJb&ACTION_ID=WEB_REC&USESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA&CONT=GUEST",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "1e51d4b021d6": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Internal Communications Manager REQ001055 Job profile",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID%3d4665486RJb%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "820f25d1dae7": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Partnership Manager",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID%3d0136316Qj5%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "a235f68b91d6": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Partnership Manager REQ001054: Send to a friend",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC108GF.open?VACANCY_ID%3d0136316Qj5%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "74a63bdeb9df": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Partnership Manager REQ001054: Apply online",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC109DF.open?REQUEST=RET&PROFILE=VACANCY_ID.TVACANCY=0136316Qj5&VACANCY_ID=0136316Qj5&ACTION_ID=WEB_REC&USESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA&CONT=GUEST",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
+   "status": "open"
+  },
+  "31479408849d": {
+   "org": "WWF-UK",
+   "first_seen": "2026-12-16",
+   "title": "Partnership Manager REQ001054 Job profile",
+   "url": "https://ce0449li.webitrent.com/ce0449li_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID%3d0136316Qj5%1BUSESSION=7277EA0C35D47AEEE1FB7174B29A4E71&WVID=5223411NZL&LANG=USA",
+   "location": "",
+   "sector": "Nature",
+   "source": "page scan",
+   "last_seen": "2026-12-16",
    "status": "open"
   }
  }
