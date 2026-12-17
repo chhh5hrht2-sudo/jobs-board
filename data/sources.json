@@ -238,8 +238,8 @@
   "sector": "Nature",
   "checked": "https://naturemetrics.jobs.personio.de/",
   "method": "page scan",
-  "found": 3,
-  "open": 3,
+  "found": 4,
+  "open": 4,
   "error": ""
  },
  {
@@ -508,8 +508,8 @@
   "sector": "Nature",
   "checked": "https://www.fauna-flora.org/career/",
   "method": "page scan",
-  "found": 2,
-  "open": 2,
+  "found": 3,
+  "open": 3,
   "error": ""
  },
  {
@@ -661,8 +661,8 @@
   "sector": "Campaigns & policy",
   "checked": "https://www.wri.org/careers/jobs",
   "method": "page scan",
-  "found": 20,
-  "open": 20,
+  "found": 18,
+  "open": 18,
   "error": ""
  },
  {
