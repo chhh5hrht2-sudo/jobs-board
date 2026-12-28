@@ -57,10 +57,10 @@
   "name": "The Climate Coalition",
   "sector": "Campaigns & policy",
   "checked": "https://www.theclimatecoalition.org/current_vacancies",
-  "method": "",
-  "found": 0,
-  "open": 0,
-  "error": "Website returned an error (403)"
+  "method": "page scan",
+  "found": 1,
+  "open": 1,
+  "error": ""
  },
  {
   "name": "The Elders",
@@ -111,10 +111,10 @@
   "name": "LDES Council",
   "sector": "Energy",
   "checked": "https://ldescouncil.com/job-openings/",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website didn't respond"
  },
  {
   "name": "National Energy System Operator (NESO)",
@@ -300,10 +300,10 @@
   "name": "Whale and Dolphin Conservation",
   "sector": "Ocean",
   "checked": "https://uk.whales.org/about/job-vacancies/",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website returned an error (520)"
  },
  {
   "name": "Global Maritime Forum",
@@ -777,10 +777,10 @@
   "name": "Finance Earth",
   "sector": "Finance",
   "checked": "https://finance.earth/careers/",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website didn't respond"
  },
  {
   "name": "Platform",
@@ -858,10 +858,10 @@
   "name": "IPPR",
   "sector": "Think tank",
   "checked": "https://www.ippr.org/jobs",
-  "method": "",
+  "method": "page scan",
   "found": 0,
   "open": 0,
-  "error": "Website returned an error (403)"
+  "error": ""
  },
  {
   "name": "Common Wealth",
