@@ -201,10 +201,10 @@
   "name": "ActionAid UK",
   "sector": "Humanitarian aid",
   "checked": "https://www.actionaid.org.uk/about-us/people-and-culture/actionaid-job-vacancies",
-  "method": "page scan",
-  "found": 1,
+  "method": "",
+  "found": 0,
   "open": 1,
-  "error": ""
+  "error": "Website returned an error (403)"
  },
  {
   "name": "Global Canopy",
@@ -381,10 +381,10 @@
   "name": "Global Witness",
   "sector": "Campaigns & policy",
   "checked": "https://globalwitness.org/en/careers/current-vacancies/",
-  "method": "page scan",
-  "found": 1,
+  "method": "",
+  "found": 0,
   "open": 1,
-  "error": ""
+  "error": "Website returned an error (500)"
  },
  {
   "name": "ClientEarth",
@@ -624,10 +624,10 @@
   "name": "Zoological Society of London (ZSL)",
   "sector": "Conservation",
   "checked": "https://careers.zsl.org/vacancies/vacancy-search-results.aspx",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website returned an error (530)"
  },
  {
   "name": "Grantham Institute",
@@ -669,10 +669,10 @@
   "name": "Opportunity Green",
   "sector": "Campaigns & policy",
   "checked": "https://opportunitygreen.org/work-with-us/",
-  "method": "page scan",
+  "method": "",
   "found": 0,
   "open": 0,
-  "error": ""
+  "error": "Website didn't respond"
  },
  {
   "name": "Sylvera",
